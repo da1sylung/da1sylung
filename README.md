@@ -10,6 +10,6 @@
 
 <div align="center"> sign my stuff! send me gimmicks! i will lvoe u fiveever...,,. <div align="center">
   
-  [strawpage](da1sylung.straw.page) 
+  [strawpage](https://da1sylung.straw.page) 
   [ata](https://daisylung.atabook.org)
 [carrd](https://daisylung.carrd.co)
