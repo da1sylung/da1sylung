@@ -6,7 +6,9 @@
 
 <div align="center"> 18yo uni student (╥﹏╥) <div align="center">
 
-<div align="center"> usually off-tab, so w2i freely! it might take a minute for me to get back to you sometimes, so dont be scared to c + h while im afk! <div align="center">
+<div align="center"> usually off-tab, so w2i freely! it might take a minute for me to get back to you sometimes, dont be scared to c + h while im afk! <div align="center">
+  
+<div align="center"> i promise im nice!! i think!!!!!! (ᵕˆヮˆ) <div align="center">
 
 <div align="center"> sign my stuff! send me gimmicks! i will lvoe u fiveever...,,. <div align="center">
   
