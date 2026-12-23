@@ -15,3 +15,5 @@
   [strawpage](https://da1sylung.straw.page) 
   [ata](https://daisylung.atabook.org)
 [carrd](https://daisylung.carrd.co)
+
+<div align="center"><img width="268" height="268" alt="cd3b95adeea7e06af6bf6518aae18f03" src="https://github.com/user-attachments/assets/f6d531c6-e747-4ceb-bd43-d0b05cbd2286" /><div align="center">
