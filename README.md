@@ -16,4 +16,4 @@
   [ata](https://daisylung.atabook.org)
 [carrd](https://daisylung.carrd.co)
 
-<div align="center"><img width="268" height="268" alt="cd3b95adeea7e06af6bf6518aae18f03" src="https://github.com/user-attachments/assets/f6d531c6-e747-4ceb-bd43-d0b05cbd2286" /><div align="center">
+<div align="center"> <img width="268" height="268" alt="34039d9a-249b-4b81-ba70-d0e4b511447b" src="https://github.com/user-attachments/assets/d4ed7eef-197b-4379-89c3-0885dce745d6" /><div align="center"> 
