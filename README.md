@@ -1,4 +1,4 @@
-<img width="500" height="281" alt="d193328821bb5ce161caa274dda30bb8" src="https://github.com/user-attachments/assets/6eff3fe7-b82d-43c4-9b5e-ef6937f30edc" />
+<img width="1199" height="799" alt="7ef46b9382e6d6e7b98ba74649b75d01" src="https://github.com/user-attachments/assets/86531f78-a1a7-4e88-b914-f93644ab7965" />
 
 <div align="center"> chris ⭑.ᐟ <div align="center">
 
